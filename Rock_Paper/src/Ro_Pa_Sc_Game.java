@@ -22,12 +22,14 @@ public class Ro_Pa_Sc_Game {
                 case 3 -> System.out.println("\"You Choose Paper\"");
                 default -> System.out.println("You Entered Invalid Choice!");
             }
+            if (user>0&&user<4)
+            {
             switch (com) {
                 case 1 -> System.out.println("\"Com Choose Scissor\"");
                 case 2 -> System.out.println("\"Com Choose Rock\"");
                 case 3 -> System.out.println("\"Com Choose Paper\"");
                 default -> System.out.println("Com entered Invalid Choice!");
-            }
+            }}
             if (user > 3 || user < 1) {
                 System.out.println("Please! Enter your valid choice: ");
 
